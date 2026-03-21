@@ -19,6 +19,6 @@ It provides real-time weather data, location-based updates, and a clean user exp
 
 - [Installation](./Installation)
 - [Architecture](./Architecture)
-- [Location Handling](./Location-Handling)
+- [Location‐Handling](./Location‐Handling)
 - [Testing](./Testing)
 - [Roadmap](./Roadmap)
