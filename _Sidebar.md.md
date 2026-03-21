@@ -3,6 +3,6 @@
 - 🏠 [[Home]]
 - 🚀 [[Installation]]
 - 🏗️ [[Architecture]]
-- 📍 [[Location-Handling]]
+- 📍 [[Location‐Handling]]
 - 🧪 [[Testing]]
 - 📌 [[Roadmap]]
