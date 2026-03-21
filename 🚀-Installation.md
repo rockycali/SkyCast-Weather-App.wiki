@@ -50,36 +50,29 @@ When launching the app:
 
 ## ⚠️ Troubleshooting
 
-### App not loading weather
+### Weather not loading
 
 - Check internet connection
-- Make sure location permission is enabled
+- Ensure location permission is enabled
 
 ---
 
 ### Location not updating
 
-- Go to iOS Settings → Privacy & Security → Location Services
-- Ensure SkyCast has access
+Go to:
+
+Settings → Privacy & Security → Location Services → SkyCast
 
 ---
 
-### Build issues in Xcode
+### Xcode build issues
 
 ```bash
-# Clean build folder
-Shift + Command + K
-```
-
-Or:
-
-```bash
-# Reset derived data
 rm -rf ~/Library/Developer/Xcode/DerivedData
 ```
 
 ---
 
-## ✅ You're Ready!
+## ✅ Done!
 
-SkyCast should now be running successfully 🎉
+Your app should now be running 🎉
