@@ -1,15 +1,15 @@
 # 📌 Roadmap
 
-This page outlines planned improvements and future features for SkyCast.
+This page outlines planned improvements and future features for **ClimaFlow**.
 
 ---
 
 ## 🚀 Upcoming Features
 
-- 📅 7-day weather forecast  
-- 🌬️ Wind speed and humidity data  
-- 🌙 Dark mode improvements  
-- ⭐ Save favorite cities  
+- 📅 Extended forecast (7-day / 10-day support)  
+- 🌬️ Detailed metrics (wind speed, humidity, precipitation)  
+- ⭐ Save favorite cities with local storage  
+- 🌙 Enhanced dark mode experience  
 
 ---
 
@@ -18,13 +18,14 @@ This page outlines planned improvements and future features for SkyCast.
 - Improve UI animations and transitions  
 - Optimize performance for faster updates  
 - Enhance error handling and user feedback  
+- Refine loading and empty states  
 
 ---
 
 ## 📱 iOS Features
 
-- 📊 Home Screen Widgets  
-- ⌚ Apple Watch support  
+- 📊 Home Screen widgets (WidgetKit)  
+- ⌚ Apple Watch companion app (watchOS)  
 - 🔔 Weather notifications and alerts  
 
 ---
@@ -32,27 +33,29 @@ This page outlines planned improvements and future features for SkyCast.
 ## 🌍 Location Improvements
 
 - Manual refresh button  
-- Better accuracy handling  
-- Improved fallback logic  
+- Better location accuracy handling  
+- Improved fallback logic for denied permissions  
 
 ---
 
 ## 🧪 Testing Improvements
 
 - Add unit tests for ViewModel  
-- Add UI tests (XCUITest)  
-- Mock API responses  
+- Add UI tests (XCTest / XCUITest)  
+- Mock API responses for consistent testing  
+- Improve coverage for edge cases  
 
 ---
 
 ## 🔮 Future Ideas
 
-- Multi-language support  
-- Offline mode (cached weather)  
-- Advanced weather details (UV index, pressure)  
+- 🌐 Multi-language support  
+- 📦 Offline mode with cached weather data  
+- 🌡️ Advanced weather details (UV index, pressure, air quality)  
+- 🧭 Multiple saved locations with quick switching  
 
 ---
 
 ## 🎯 Goal
 
-Continue improving SkyCast into a fully-featured, production-ready weather app with a clean user experience and reliable performance.
+Continue evolving **ClimaFlow** into a fully-featured, production-ready weather app with a clean user experience, strong performance, and scalable architecture.
