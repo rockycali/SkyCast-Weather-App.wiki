@@ -1,6 +1,6 @@
 # 📍 Location Handling
 
-SkyCast uses **CoreLocation** to retrieve the user’s current location and display weather data automatically.
+ClimaFlow uses **CoreLocation** to retrieve the user’s current location and display weather data automatically.
 
 ---
 
@@ -21,12 +21,12 @@ The app requests permission, retrieves coordinates, and updates the UI with weat
 
 ## 📍 Location Manager
 
-SkyCast uses a custom `LocationManager` to:
+ClimaFlow uses a custom `LocationManager` to:
 
-- Request location access
-- Track authorization status
-- Fetch current coordinates
-- Reverse geocode city name
+- Request location access  
+- Track authorization status  
+- Fetch current coordinates  
+- Reverse geocode city name  
 
 ---
 
@@ -49,21 +49,19 @@ SkyCast uses a custom `LocationManager` to:
 
 If location permission is denied:
 
-- Default city is used  
-- User can manually search for a city  
+- A default city is used  
+- The user can manually search for a city  
 
 ---
 
 ## 🧪 Debug Logs
 
-``` id="h0lvmp"
 📍 requestLocation tapped
 📍 requesting permission
 📍 authorization changed
 📍 didUpdateLocations
 🌦 loadWeather called
 🌦 cityName updated
-```
 
 ---
 
@@ -71,12 +69,12 @@ If location permission is denied:
 
 - Location may update twice on first launch  
 - This can happen during permission handling  
-- Behavior is expected and handled safely  
+- This behavior is expected and handled safely  
 
 ---
 
 ## 🧠 Future Improvements
 
-- Add manual refresh button  
 - Improve location accuracy handling  
 - Add background updates (optional)  
+- Provide clearer user feedback for denied permissions
