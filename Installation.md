@@ -1,17 +1,14 @@
 # 🚀 Installation
 
-## Requirements
-
-- Xcode 15+
-- iOS 17+
-- Swift 5+
+Follow these steps to run **ClimaFlow** locally.
 
 ---
 
-## 1. Clone the Repository
+## 📦 Clone Repository
 
 ```bash
 git clone https://github.com/rockycali/SkyCast-Weather-App.git
+cd SkyCast-Weather-App
 ```
 
 ---
