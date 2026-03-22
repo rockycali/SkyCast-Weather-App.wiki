@@ -54,6 +54,7 @@ If location permission is denied:
 
 ---
 
+```markdown
 ## 🧪 Debug Logs
 
     📍 requestLocation tapped
