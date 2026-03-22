@@ -1,17 +1,17 @@
 # 🧪 Testing
 
-This page outlines how SkyCast was tested to ensure reliability and correct behavior.
+This page outlines how **ClimaFlow** was tested to ensure reliability and correct behavior.
 
 ---
 
 ## ✅ Manual Testing Checklist
 
-- [ ] App launches without crashes  
-- [ ] Location permission prompt appears  
-- [ ] Weather loads after permission is granted  
-- [ ] City search works correctly  
-- [ ] UI updates smoothly  
-- [ ] No duplicate or incorrect data  
+- [x] App launches without crashes  
+- [x] Location permission prompt appears  
+- [x] Weather loads after permission is granted  
+- [x] City search works correctly  
+- [x] UI updates smoothly  
+- [x] No duplicate or incorrect data  
 
 ---
 
@@ -19,37 +19,40 @@ This page outlines how SkyCast was tested to ensure reliability and correct beha
 
 ### Scenario 1: Allow Permission
 - Grant location access  
-- App should automatically load weather  
+- App automatically loads weather  
 
 ### Scenario 2: Deny Permission
 - Deny location access  
-- App should fall back to default city  
+- App falls back to a default city  
 
 ---
 
 ## 🌍 Search Testing
 
-- Search for a valid city → weather loads  
+- Search for a valid city → weather loads correctly  
 - Search for an invalid city → handled gracefully  
 
 ---
 
 ## 🔄 Data Updates
 
-- Weather updates when location changes  
+- Pull-to-refresh reloads current data  
+- Weather updates when the selected source changes  
 - UI reflects new data instantly  
 
 ---
 
 ## 🧪 Debug Logs
 
-```
 📍 requestLocation tapped
+📍 requesting permission
 📍 authorization changed
 📍 didUpdateLocations
 🌦 loadWeather called
 🌦 cityName updated
-```
+🔄 Pull-to-refresh triggered
+⚠️ search cancelled
+⚠️ load cancelled
 
 ---
 
@@ -60,10 +63,12 @@ This page outlines how SkyCast was tested to ensure reliability and correct beha
 
 ---
 
-## ⚠️ Known Issues During Testing
+## ⚠️ Notes
 
 - Location may update twice on first launch  
-- Minor delay in city name update  
+- This can happen during permission handling  
+- Request cancellation logs may appear when a new request replaces a previous one  
+- System-level console warnings (e.g. haptics, keyboard logs) were observed but do not affect app functionality  
 
 ---
 
@@ -78,4 +83,4 @@ This page outlines how SkyCast was tested to ensure reliability and correct beha
 
 ## ✅ Result
 
-SkyCast performs reliably under normal usage conditions and handles edge cases appropriately.
+ClimaFlow performs reliably across simulator and physical device testing, including location handling, city search, and data refresh behavior.
