@@ -62,7 +62,6 @@ If location permission is denied:
 📍 didUpdateLocations
 🌦 loadWeather called
 🌦 cityName updated
-
 ---
 
 ## ⚠️ Notes
