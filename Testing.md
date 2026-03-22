@@ -44,6 +44,8 @@ This page outlines how **ClimaFlow** was tested to ensure reliability and correc
 
 ## 🧪 Debug Logs
 
+Representative logs observed during testing:
+
 ```swift
 📍 requestLocation tapped
 📍 requesting permission
