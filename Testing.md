@@ -44,6 +44,7 @@ This page outlines how **ClimaFlow** was tested to ensure reliability and correc
 
 ## 🧪 Debug Logs
 
+```swift
 📍 requestLocation tapped
 📍 requesting permission
 📍 authorization changed
@@ -53,6 +54,7 @@ This page outlines how **ClimaFlow** was tested to ensure reliability and correc
 🔄 Pull-to-refresh triggered
 ⚠️ search cancelled
 ⚠️ load cancelled
+```
 
 ---
 
