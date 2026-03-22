@@ -56,12 +56,13 @@ If location permission is denied:
 
 ## 🧪 Debug Logs
 
-📍 requestLocation tapped
-📍 requesting permission
-📍 authorization changed
-📍 didUpdateLocations
-🌦 loadWeather called
-🌦 cityName updated
+    📍 requestLocation tapped
+    📍 requesting permission
+    📍 authorization changed
+    📍 didUpdateLocations
+    🌦 loadWeather called
+    🌦 cityName updated
+
 ---
 
 ## ⚠️ Notes
